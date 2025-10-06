@@ -56,6 +56,7 @@ This project was built as part of a college Application Development and Delivery
 ```bash
 git clone https://github.com/Dante451/Personal-Finance-App.git
 cd personal-finance-tracker
+```
 
 ### **Instructions**
 
@@ -66,7 +67,7 @@ cd personal-finance-tracker
 - Type: npm start
 - Enjoy the app!
 
-```
+---
 
 ## **Author**
 
