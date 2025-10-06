@@ -20,10 +20,10 @@ This project was built as part of a college Application Development and Delivery
 ## Screenshots
 
 **Spending Pie Chart (By Category)**  
-<img src="chart.png" alt="Pie Chart by Category" width="600">
+<img src="assets/chart.png" alt="Pie Chart by Category" width="600">
 
 **Spending Line Chart (Over Time)**  
-<img src="graph.png" alt="Line Chart Over Time" width="600">
+<img src="assets/graph.png" alt="Line Chart Over Time" width="600">
 
 ---
 
