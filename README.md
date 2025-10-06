@@ -58,6 +58,8 @@ git clone https://github.com/Dante451/Personal-Finance-App.git
 cd personal-finance-tracker
 ```
 
+---
+
 ### **Instructions**
 
 - Open up a terminal and type: cd backend
