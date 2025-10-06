@@ -1,0 +1,28 @@
+{
+  "expenses": [
+    {
+      "id": 1759762190662,
+      "category": "Rent",
+      "amount": "1200",
+      "date": "2025-10-01"
+    },
+    {
+      "id": 1759762199609,
+      "category": "Cell Bill",
+      "amount": "60",
+      "date": "2025-10-14"
+    },
+    {
+      "id": 1759762220957,
+      "category": "Groceries ",
+      "amount": "75",
+      "date": "2025-10-07"
+    },
+    {
+      "id": 1759762231944,
+      "category": "Groceries",
+      "amount": "67",
+      "date": "2025-10-21"
+    }
+  ]
+}
