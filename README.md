@@ -66,6 +66,8 @@ cd personal-finance-tracker
 - Type: npm start
 - Enjoy the app!
 
+```
+
 ## **Author**
 
 Dante Daciuk
