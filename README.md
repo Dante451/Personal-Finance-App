@@ -57,6 +57,15 @@ This project was built as part of a college Application Development and Delivery
 git clone https://github.com/Dante451/Personal-Finance-App.git
 cd personal-finance-tracker
 
+### **Instructions**
+
+- Open up a terminal and type: cd backend
+- Type: node server.js
+- Leave terminal open
+- Open up a second terminal and type: cd frontend
+- Type: npm start
+- Enjoy the app!
+
 ## **Author**
 
 Dante Daciuk
