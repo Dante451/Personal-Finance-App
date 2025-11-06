@@ -1,4 +1,4 @@
-# 💰 Personal Finance Tracker
+# Personal Finance Tracker
 
 A full-stack React + Node.js application to track personal expenses, visualize spending with interactive charts, and export your data to CSV.  
 
@@ -8,12 +8,12 @@ This project was built as part of a college Application Development and Delivery
 
 ## **Features**
 
-- Add, edit, and delete expenses ✅  
-- Export all expenses to CSV ✅  
-- Interactive **Pie Chart**: visualize spending by category ✅  
-- Interactive **Line Chart**: visualize spending over time ✅  
-- Toggle between chart views ✅  
-- Fully responsive React frontend and Node.js backend  
+- Add, edit, and delete expenses   
+- Export all expenses to CSV   
+- Interactive **Pie Chart**: visualize spending by category   
+- Interactive **Line Chart**: visualize spending over time   
+- Toggle between chart views  
+- Fully responsive React frontend and Node.js backend 
 
 ---
 
